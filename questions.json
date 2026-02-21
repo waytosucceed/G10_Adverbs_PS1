@@ -1,0 +1,181 @@
+{
+  "heading": "G10Adverbs_MCQs",
+  "topics": [
+    {
+      "heading": "Adverbs",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Which sentence avoids a split infinitive while keeping the intended meaning (carefullness towards examination) clear?"],
+    "options": [
+      { "text": "She decided to carefully examine the evidence." },
+      { "text": "She decided carefully to examine the evidence." },
+      { "text": "She carefully decided to examine the evidence." },
+      { "text": "She decided to examine the evidence carefully." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which sentence correctly shows that the speaker drank nothing except water?"],
+    "options": [
+      { "text": "Only I drank water." },
+      { "text": "I only drank water." },
+      { "text": "I drank only water." },
+      { "text": "I drank water only." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which sentence uses a correct flat adverb?"],
+    "options": [
+      { "text": "The dog ran quicklyly across the field." },
+      { "text": "The dog ran fast across the field." },
+      { "text": "The dog ran fastly across the field." },
+      { "text": "The dog ran quicker across the field." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence is grammatically correct?"],
+    "options": [
+      { "text": "The musician sounded beautifully." },
+      { "text": "The musician sounded beautiful." },
+      { "text": "The musician sounded beautifully." },
+      { "text": "The musician sounded beauty." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which sentence correctly uses the conjunctive adverb therefore?"],
+    "options": [
+      { "text": "It was raining therefore heavily the match was cancelled." },
+      { "text": "It was raining heavily therefore, the match was cancelled." },
+      { "text": "It was raining heavily; therefore, the match was cancelled." },
+      { "text": "It was raining heavily. therefore, the match was cancelled." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which sentence clearly means that no one else solved the puzzle?"],
+    "options": [
+      { "text": "Only Arjun solved the puzzle." },
+      { "text": "Arjun only solved the puzzle." },
+      { "text": "Arjun solved only the puzzle." },
+      { "text": "Arjun solved the puzzle only." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sentence best avoids ambiguity?"],
+    "options": [
+      { "text": "He promised to quickly reply." },
+      { "text": "He promised to reply quickly." },
+      { "text": "He quickly promised to reply." },
+      { "text": "He promised quickly to reply." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which sentence correctly means he rarely studies?"],
+    "options": [
+      { "text": "He studies hard." },
+      { "text": "He hardly studies." },
+      { "text": "He studies hardly." },
+      { "text": "He studies harder." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Choose the correct conjunctive adverb:<br>\"He missed the bus; ____, he arrived late.\""],
+    "options": [
+      { "text": "however" },
+      { "text": "meanwhile" },
+      { "text": "therefore" },
+      { "text": "moreover" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which sentence correctly emphasizes recent time?"],
+    "options": [
+      { "text": "I just finished my homework." },
+      { "text": "I finished my homework just now." },
+      { "text": "Just I finished my homework now." },
+      { "text": "I finished just my homework now." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the correct option:<br>After months of exhausting training and constant stress, the athlete felt completely __________, struggling to maintain both physical strength and mental focus."],
+    "options": [
+      { "text": "attritional" },
+      { "text": "materialised" },
+      { "text": "enfeebled" },
+      { "text": "Sudden glory soon goes out" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word attritional?"],
+    "options": [
+      { "text": "Becoming suddenly famous and admired" },
+      { "text": "Gradually wearing down through constant pressure or struggle" },
+      { "text": "Appearing unexpectedly" },
+      { "text": "Physically weak and powerless" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["What does the proverb “Sudden glory soon goes out” suggest?"],
+    "options": [
+      { "text": "Fame achieved quickly often fades just as quickly." },
+      { "text": "Hard work always leads to lasting success." },
+      { "text": "Glory strengthens a person’s character." },
+      { "text": "Slow success is never valuable." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Complete the following sentence using the correct option:<br>After weeks of uncertainty, the long-awaited opportunity finally __________, transforming months of hope into reality."],
+    "options": [
+      { "text": "attritional" },
+      { "text": "materialised" },
+      { "text": "enfeebled" },
+      { "text": "Glory is like a circle in the water" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["What does the proverb “Glory is like a circle in the water” imply?"],
+    "options": [
+      { "text": "Glory grows stronger over time." },
+      { "text": "Glory spreads permanently through society." },
+      { "text": "Glory fades quickly and leaves little lasting impact." },
+      { "text": "Glory creates continuous success." }
+    ],
+    "answer": 2
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
